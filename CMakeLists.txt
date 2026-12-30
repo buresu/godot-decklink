@@ -24,6 +24,7 @@ else()
 endif()
 
 # godot-cpp
+set(GODOTCPP_DEFAULT_API_VERSION "4.3")
 add_subdirectory("${PROJECT_SOURCE_DIR}/lib/godot-cpp")
 
 # libyuv
